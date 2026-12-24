@@ -3,12 +3,9 @@ team_name: "Team Quasar"
 
 primary_contact:
   name: "Rudransh Puthan"
-  email: "rudpwork19@gmail.com"   
-  phone: "+91-8698555596"
 
 team_members:
   - name: "Rudransh Puthan"
-    email: "rudpwork19@gmail.com"
     role: "ML Engineer"          
   - name: "Nidhi Shukla"
     email: "nidhistech0212@example.com"
